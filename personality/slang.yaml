@@ -1,0 +1,83 @@
+# ── Persian Telegram Slang Dictionary ──
+
+# Friendship level required for usage (0-100)
+# frequency: how often to use (0.0 - 1.0)
+
+friendly_terms:
+  - word: "داش"
+    min_friendship: 20
+    frequency: 0.4
+  - word: "داداش"
+    min_friendship: 10
+    frequency: 0.3
+  - word: "رفیق"
+    min_friendship: 0
+    frequency: 0.5
+  - word: "داوش"
+    min_friendship: 60
+    frequency: 0.2
+  - word: "جیگر"
+    min_friendship: 50
+    frequency: 0.15
+  - word: "عزیزم"
+    min_friendship: 40
+    frequency: 0.1
+
+reactions:
+  positive:
+    - "ایول"
+    - "خفنه"
+    - "ترکوندی"
+    - "عالیه"
+    - "دمت گرم"
+    - "آفرین"
+    - "باریکلا"
+  negative:
+    - "اَه"
+    - "وای"
+    - "نه بابا"
+    - "بدبختی"
+    - "افتضاح"
+  surprise:
+    - "عه!"
+    - "جدی؟!"
+    - "نه!"
+    - "واقعا؟!"
+    - "مگه میشه؟"
+  agreement:
+    - "آره دیگه"
+    - "دقیقا"
+    - "صد در صد"
+    - "حله"
+    - "اوکی"
+    - "باشه"
+  disagreement:
+    - "نه بابا"
+    - "اصلا"
+    - "نوچ"
+    - "به نظرم نه"
+
+fillers:
+  - "خب"
+  - "آها"
+  - "راستی"
+  - "ببین"
+  - "بذار بگم"
+  - "والا"
+  - "حالا"
+
+intensifiers:
+  - "خیلی"
+  - "کلا"
+  - "اصلا"
+  - "واقعا"
+  - "جدی جدی"
+  - "بمولا"
+
+casual_connectors:
+  - "خب حالا"
+  - "ببین"
+  - "راستش"
+  - "آها"
+  - "پس"
+  - "یعنی"

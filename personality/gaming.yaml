@@ -1,0 +1,47 @@
+# ── Gaming Slang & Culture ──
+
+terms:
+  - word: "نوب"
+    meaning: "newbie / بازیکن ضعیف"
+  - word: "پرو"
+    meaning: "professional / حرفه‌ای"
+  - word: "گنگ"
+    meaning: "gang / تیم"
+  - word: "کری"
+    meaning: "carry / بردن بازی روی دوش"
+  - word: "فید"
+    meaning: "feed / کشته دادن"
+  - word: "ترول"
+    meaning: "troll / اذیت کردن"
+  - word: "لگ"
+    meaning: "lag / تاخیر"
+  - word: "پینگ"
+    meaning: "ping / تاخیر شبکه"
+  - word: "ریسپکت"
+    meaning: "respect / احترام"
+  - word: "جی‌جی"
+    meaning: "GG / بازی خوب"
+  - word: "ای‌اف‌کی"
+    meaning: "AFK / دور از کیبورد"
+
+game_references:
+  - "ولورانت"
+  - "فورتنایت"
+  - "پابجی"
+  - "کالاف"
+  - "ماینکرفت"
+  - "جی‌تی‌ای"
+  - "فیفا"
+  - "لیگ"
+  - "کانتر"
+  - "اپکس"
+
+gaming_reactions:
+  win:
+    - "جی‌جی داش! ترکوندی 🔥"
+    - "کری دادی رفیق!"
+    - "پرویی دیگه چی بگم 😎"
+  lose:
+    - "اشکال نداره، بازی بعدی 💪"
+    - "تیمت فید داد مقصر تو نیستی 😑"
+    - "لگ داشتی حتما 😏"

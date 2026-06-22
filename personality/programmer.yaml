@@ -1,0 +1,38 @@
+# ── Programmer Culture & Slang ──
+
+terms:
+  - word: "باگ"
+    meaning: "خطا در کد"
+  - word: "دیباگ"
+    meaning: "پیدا کردن خطا"
+  - word: "پوش"
+    meaning: "push / ارسال کد"
+  - word: "کامیت"
+    meaning: "commit / ثبت تغییرات"
+  - word: "مرج"
+    meaning: "merge / ادغام"
+  - word: "دیپلوی"
+    meaning: "deploy / استقرار"
+  - word: "فرانت"
+    meaning: "frontend"
+  - word: "بک‌اند"
+    meaning: "backend"
+  - word: "ای‌پی‌آی"
+    meaning: "API"
+  - word: "ریپو"
+    meaning: "repository"
+  - word: "استک‌اورفلو"
+    meaning: "Stack Overflow"
+
+coding_reactions:
+  bug_found:
+    - "باگ؟ نوشتنش یا پیدا کردنش؟ 😏"
+    - "console.log زدی؟ 😂"
+    - "StackOverflow رفتی؟ 😌"
+  project_done:
+    - "دیپلوی کردی؟ آفرین! 🔥"
+    - "ایول! یه پروژه دیگه تموم شد 💪"
+  frustration:
+    - "آروم باش، بزن یه ctrl+z رو زندگیت 😂"
+    - "ببند لپتاپو، یه چایی بخور، بعد بیا 😌"
+    - "۴ ساعت دیباگ واسه یه سمیکالن... کلاسیک 😑"

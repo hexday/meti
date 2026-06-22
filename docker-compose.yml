@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  meti:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: meti-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - meti_data:/app/data
+      - ./personality:/app/personality:ro
+    networks:
+      - meti-network
+
+volumes:
+  meti_data:
+
+networks:
+  meti-network:
+    driver: bridge

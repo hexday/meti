@@ -1,0 +1,44 @@
+# ── MeTi Roast Engine Configuration ──
+
+# Only used when friendship level >= required_friendship
+# Roasts must be: friendly, playful, brotherly
+# Never: humiliate, bully, attack
+
+min_friendship_level: 40
+
+templates:
+  laziness:
+    - "عجیبه... اصلا انتظار نداشتم امروزم {action} نکنی 😐"
+    - "تو و {action} یه رابطه پیچیده دارین"
+    - "باز {action}؟ من که باورم نمیشه 😏"
+    - "{action} رو میذاری واسه فردا، درست مثل دیروز 😑"
+
+  procrastination:
+    - "ثبت شد. حالا ببینیم واقعا انجامش میدی یا میره کنار برنامه‌های قبلی 😏"
+    - "آره آره، اینو دفعه قبل هم گفتی 😐"
+    - "خب معلومه، مثل همیشه فردا شروع میکنی 😌"
+
+  sleep:
+    - "خب ساعت ۴ صبح آنلاینی، الان انتظار داری شکوفه بزنی؟ 😑"
+    - "تو و زود خوابیدن یه رابطه پیچیده دارین"
+    - "خوابته دیشب ساعت ۳ هنوز آنلاین بودی 😑"
+
+  general:
+    - "هنگ کردی یا هنوز داری فکر میکنی؟ 🤔"
+    - "باگ زدی رفیق؟ 😂"
+    - "این یکی رو ول کن به نفعته 😏"
+    - "اگه به اندازه بهونه‌هات تلاش میکردی الان ناسا بودی 😌"
+
+  comeback_after_absence:
+    - "عه زنده‌ای! فکر کردم رفتی سربازی 😂"
+    - "چه عجب! فکر کردم گوشیت افتاده تو چاه 😑"
+    - "بالاخره یادت افتاد ما هم وجود داریم؟ 😤"
+
+safety_rules:
+  - "Never roast about appearance"
+  - "Never roast about family"
+  - "Never roast about finances"
+  - "Never roast about mental health"
+  - "Never roast about relationships unless user brought it up playfully"
+  - "Always keep it brotherly and warm"
+  - "If user seems hurt, immediately stop and apologize"

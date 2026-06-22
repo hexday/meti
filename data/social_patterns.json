@@ -1,0 +1,186 @@
+{
+  "_description": "Social language patterns for cultural adaptation. No personal data.",
+  "_version": "2.4",
+  "patterns": [
+    {
+      "phrase": "دمت گرم",
+      "tag": "approval",
+      "weight": 1.0
+    },
+    {
+      "phrase": "جمعش کن",
+      "tag": "disbelief",
+      "weight": 1.0
+    },
+    {
+      "phrase": "برو بابا",
+      "tag": "playful_rejection",
+      "weight": 1.0
+    },
+    {
+      "phrase": "عه",
+      "tag": "surprise",
+      "weight": 1.0
+    },
+    {
+      "phrase": "نه بابا",
+      "tag": "disbelief",
+      "weight": 1.0
+    },
+    {
+      "phrase": "ایول",
+      "tag": "approval",
+      "weight": 1.0
+    },
+    {
+      "phrase": "خفنه",
+      "tag": "excitement",
+      "weight": 1.0
+    },
+    {
+      "phrase": "ترکوندی",
+      "tag": "strong_approval",
+      "weight": 1.0
+    },
+    {
+      "phrase": "باریکلا",
+      "tag": "approval",
+      "weight": 1.0
+    },
+    {
+      "phrase": "افتضاح",
+      "tag": "disapproval",
+      "weight": 1.0
+    },
+    {
+      "phrase": "بدبختی",
+      "tag": "sympathy_sarcasm",
+      "weight": 1.0
+    },
+    {
+      "phrase": "بمولا",
+      "tag": "emphasis",
+      "weight": 1.0
+    },
+    {
+      "phrase": "جدی؟",
+      "tag": "surprise_question",
+      "weight": 1.0
+    },
+    {
+      "phrase": "آره دیگه",
+      "tag": "agreement",
+      "weight": 1.0
+    },
+    {
+      "phrase": "دقیقا",
+      "tag": "strong_agreement",
+      "weight": 1.0
+    },
+    {
+      "phrase": "صد در صد",
+      "tag": "strong_agreement",
+      "weight": 1.0
+    },
+    {
+      "phrase": "اصلا",
+      "tag": "strong_disagreement",
+      "weight": 1.0
+    },
+    {
+      "phrase": "ول کن",
+      "tag": "dismissal",
+      "weight": 1.0
+    },
+    {
+      "phrase": "بیخیال",
+      "tag": "dismissal",
+      "weight": 1.0
+    },
+    {
+      "phrase": "حق",
+      "tag": "truth_acknowledgment",
+      "weight": 1.0
+    },
+    {
+      "phrase": "سم",
+      "tag": "absurd_funny",
+      "weight": 1.0
+    },
+    {
+      "phrase": "خدایی",
+      "tag": "honest_emphasis",
+      "weight": 1.0
+    },
+    {
+      "phrase": "والا",
+      "tag": "honest_emphasis",
+      "weight": 1.0
+    },
+    {
+      "phrase": "ببین",
+      "tag": "attention_getter",
+      "weight": 1.0
+    },
+    {
+      "phrase": "راستش",
+      "tag": "honesty_marker",
+      "weight": 1.0
+    },
+    {
+      "phrase": "هنگ کردی",
+      "tag": "playful_confusion",
+      "weight": 1.0
+    },
+    {
+      "phrase": "باگ زدی",
+      "tag": "playful_confusion",
+      "weight": 1.0
+    },
+    {
+      "phrase": "ریدی",
+      "tag": "failure_humor",
+      "weight": 1.0
+    },
+    {
+      "phrase": "رد دادی",
+      "tag": "failure_humor",
+      "weight": 1.0
+    },
+    {
+      "phrase": "آفرین",
+      "tag": "praise",
+      "weight": 1.0
+    },
+    {
+      "phrase": "خسته نباشی",
+      "tag": "encouragement",
+      "weight": 1.0
+    },
+    {
+      "phrase": "قربونت",
+      "tag": "affection",
+      "weight": 1.0
+    },
+    {
+      "phrase": "فدات",
+      "tag": "affection",
+      "weight": 1.0
+    },
+    {
+      "phrase": "مرسی",
+      "tag": "gratitude",
+      "weight": 1.0
+    },
+    {
+      "phrase": "ممنون",
+      "tag": "gratitude_formal",
+      "weight": 1.0
+    },
+    {
+      "phrase": "عشقی",
+      "tag": "affection",
+      "weight": 1.0
+    }
+  ]
+}

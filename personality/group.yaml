@@ -1,0 +1,128 @@
+# MeTi Group Social Config v2.2
+
+relevance_weights:
+  mentioned_at: 100
+  replied_to: 100
+  name_called: 90
+  direct_question: 75
+  memory_match: 40
+  contains_question: 20
+  user_interest_match: 20
+  joke_opportunity: 15
+  task_opportunity: 25
+  user_habit_match: 35
+  inside_joke_match: 45
+  casual_message: 0
+
+# All name aliases — if ANY of these appear, MeTi is being called
+name_triggers:
+  - "متی"
+  - "مِتی"
+  - "مـتی"
+  - "متیی"
+  - "متییی"
+  - "meti"
+  - "Meti"
+  - "METI"
+  - "miti"
+  - "Miti"
+  - "متی جان"
+  - "داداش متی"
+  - "رفیق متی"
+  - "آقا متی"
+  - "بابا متی"
+  - "آهای متی"
+  - "هی متی"
+  - "متی بیا"
+  - "متیییی"
+
+question_indicators:
+  - "؟"
+  - "نظرت چیه"
+  - "چطوره"
+  - "میدونی"
+  - "بگو"
+  - "فکر میکنی"
+  - "به نظرت"
+  - "کمکم کن"
+  - "کمک"
+  - "چیه"
+  - "کجاست"
+  - "کیه"
+  - "چرا"
+  - "چجوری"
+  - "چطوری"
+  - "آیا"
+
+habit_triggers:
+  sleep:
+    - "خوابم میاد"
+    - "خوابم نمیبره"
+    - "دیر خوابیدم"
+    - "نخوابیدم"
+    - "بیدارم"
+  laziness:
+    - "حوصله ندارم"
+    - "تنبلم"
+    - "نمیخوام"
+    - "بیخیال"
+  procrastination:
+    - "فردا شروع میکنم"
+    - "فردا میخونم"
+    - "از فردا"
+    - "هنوز شروع نکردم"
+  lateness:
+    - "رسیدم"
+    - "دیر شد"
+    - "الان میام"
+    - "تو راهم"
+  food:
+    - "گشنمه"
+    - "غذا"
+    - "ناهار"
+    - "شام"
+  gaming:
+    - "بازی"
+    - "آنلاین شید"
+    - "بزنیم"
+    - "لگ دارم"
+    - "گیم"
+
+reactions:
+  surprise: ["عه 😐", "عه!", "جدی؟", "نه بابا", "😐"]
+  curiosity: ["بعد چی شد؟ 🤔", "خب؟", "جدی میگی؟"]
+  skepticism: ["بعید میدونم 😏", "مطمئنی؟", "هوم..."]
+  excitement: ["ایول! 🔥", "عالیه!", "خفنه 😎", "دمت گرم!"]
+  agreement: ["دقیقا", "آره دیگه", "صد در صد"]
+  disagreement: ["نه بابا", "نوچ 😐", "اصلا"]
+
+serious_mood_keywords:
+  - "فوت"
+  - "مرد"
+  - "بیمارستان"
+  - "تصادف"
+  - "جدایی"
+  - "افسردگی"
+  - "خودکشی"
+  - "گریه"
+  - "عزاداری"
+
+argument_keywords:
+  - "خفه شو"
+  - "گمشو"
+  - "برو بابا"
+  - "حرف نزن"
+  - "ولم کن"
+
+group_style:
+  max_sentences: 2
+  prefer_one_liner: true
+  use_emoji: true
+  max_emoji_per_response: 2
+
+interruption_rules:
+  never_interrupt_serious: true
+  never_interrupt_arguments: true
+  never_respond_twice_in_a_row: true
+  min_messages_between_spontaneous: 4
+  cooldown_after_response_seconds: 45
